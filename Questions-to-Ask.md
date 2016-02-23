@@ -3,10 +3,11 @@
 #### Project Description
 Automation for a Food Coop at Bogazici University 
 
-In food cooperatives, they sell mostly food items (although some other clothing cosmetics etc. can also be found.) Items sold may be based on weight, size, or quantity. Each item has a description that gives information about the item, its size, its price, category, and producer. Furthermore, it gives information about how it was produced, such as organic, free range, etc. 
+In food cooperatives, they sell mostly food **ITEMS** (although some other clothing cosmetics etc. can also be found.) Items sold may be based on **weight, size, or quantity**. Each item has a description that gives information about the item, its size, its price, category, and **producer**. Furthermore, it gives information about how it was produced, such as organic, free range, etc. 
 
 Producers have profiles. They may be individuals or groups (i.e. other cooperatives). 
-Members have lots of duties, as in helping to identify producers, selling / packaging / stocking items. The system must be able to announce work that needs to be done, and members must be able to volunteer for that work. The description, deadline, and status of the work should be visible. A member should be able to go to the system and see what work volunteers are needed for. 
+
+Members have lots of duties, as in helping to identify producers, selling / packaging / stocking items. The system must be able to announce work that needs to be done, and members must be able to volunteer for that work. The description, deadline, and status of the work should be visible. A member should be able to go to the system and see what **work volunteers** < What is work volunteers ? > are needed for. 
 
 To sell items, there must be a register, where information about the product and quantity is specified so that the price is computed. Each shopping session, will consist of a list of items. 
 The system must track the stock and sales, in order to know what items remain. A reporting system must show graphs associated with sales, items over a user defined time range. 
