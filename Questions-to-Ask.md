@@ -28,6 +28,11 @@ The system must track the stock and sales, in order to know what items remain. A
 Members must be able to see the producers, items and their properties, the items they bought, and announcement: such as: “Fresh Eggs from Gebze arrived. Come and get them before they are all gone.” 
 Members can give information about themselves and set their privacy as to which fields can be seen by public or other members or nobody. 
 
+***
+So, members are the users who buy items from the system? 
+Is it similar to n11.com?
+***
+
 Members must be able to comment on items with experiences, recipes, etc. They must also be able to rate item quality on a 5 star scale. 
 
 There must be a place that describes the cooperative (About Us)
