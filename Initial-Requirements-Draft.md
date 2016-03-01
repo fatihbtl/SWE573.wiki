@@ -1,6 +1,6 @@
 Automation for Food Coop at Bogazici University
 
-#Table of Contents
+#BUKOOP Food Automation Project
 
 ##1. Introduction
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;BUKOOP is the system where people in the campus can sell,stock and prepare items. The main objective to build such a system to be a bridge between consumer and the producer. Since the project is about Food Coop, the system will be based on food items. The system also let registered users to see the work list and take an action accordingly. Additionally, a reporting and a rating system will be introduced.
