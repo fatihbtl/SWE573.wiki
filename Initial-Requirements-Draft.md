@@ -3,7 +3,7 @@ Automation for Food Coop at Bogazici University
 #Table of Contents
 
 ##1. Introduction
-     BUKOOP is the system where people in the campus can sell,stock and prepare items. The main objective to build such a system to be a bridge between consumer and the seller. Since the project is about Food Coop, the system will be based on food items. The system also let registered users to see the work list and take an action accordingly. Additionally, a reporting and a rating system will be introduced.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;BUKOOP is the system where people in the campus can sell,stock and prepare items. The main objective to build such a system to be a bridge between consumer and the producer. Since the project is about Food Coop, the system will be based on food items. The system also let registered users to see the work list and take an action accordingly. Additionally, a reporting and a rating system will be introduced.
 
 ##2. Functional Requirements
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* Users who want to sell items shall use the system register with an email address, username and password. Email address will be the identification of the user and shall be used in login operations along with the password.
@@ -24,6 +24,24 @@ Automation for Food Coop at Bogazici University
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* The products shall be categorized by main categories such as milk,eggs,beans etc.
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* There shall be an "About Us" page that describes the cooperative and contact options.
+
 ##3. Non-Functional Requirements
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* This application shall be created with open source libraries such as Tomcat,Java and MySQL. This document will be updated after handshake.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* This application shall be based on web application. Thus, any modern browser such as Opera,Safari,Chrome,IE,Mozilla shall support it.
+
 ##4. Questions
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. What properties should producers keep ? & What is the difference between individual and groups ?
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. What is work volunteers ? Are we talking about a register methodology ? Eg. Step by step register process
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Who can sell items ? Members only ? If so, what is the duty of Producers ?
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. So, members are the users who buy items from the system? 
+
 ##5. Screen Mocks
+
+This section will be filled up after the requirements have been validated.
