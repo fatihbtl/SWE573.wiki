@@ -10,7 +10,20 @@ Automation for Food Coop at Bogazici University
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;** ‘Forgot my password’ functionality shall be provided. User shall enter email address and if any user record matches that information then a new password will be send to the found user’s email address.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* There will be an administrator module to add new members and new products to the system
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* There shall be an administrator module to add new members and new products to the system.Also, admin shall be responsible for setting the price of a product.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* The system shall list the works that needs to be done and this list shall be visible to the members of the system.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* There shall be a parametric discount module and this module should give members a pre-defined discount on their own shoppings.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* The system will keep the stock information and update itself after each sale.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* A reporting module shall be provided by the system. Furthermore, together with administrators, all members shall be able to see the reports.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* Either members or non-members shall see the comments, and only members can comment on item.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* The products shall be categorized by main categories such as milk,eggs,beans etc.
+
 ##3. Non-Functional Requirements
 ##4. Questions
 ##5. Screen Mocks
